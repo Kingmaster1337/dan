@@ -1,0 +1,95 @@
+/* ===========================
+   RESET & BASSTILAR
+   =========================== */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+   
+  body {
+    background-color: #f0f0f0; /* Ljusgrå bakgrund */
+    min-height: 100vh;         /* Se till att sidan fyller hela höjden */
+    display: flex;
+    flex-direction: column;    /* Så att header alltid ligger överst */
+  }
+   
+  /* ===========================
+     HEADER
+     =========================== */
+  header {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+  }
+   
+  header .logo {
+    font-weight: bold;
+    font-size: 18px;
+  }
+   
+  header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+   
+  header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+   
+  header nav ul li a:hover {
+    text-decoration: underline;
+  }
+   
+  /* ===========================
+     MAIN LAYOUT
+     =========================== */
+  main {
+    flex: 1;              /* Fyller utrymmet under headern */
+    display: flex;        /* Dela upp i två kolumner */
+  }
+   
+  /* Vänstra halvan */
+  .left {
+    background-color: black;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+   
+  .profile-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;   /* Gör bilden rund */
+    border: 5px solid black; /* Smälter in i bakgrunden */
+  }
+   
+  /* Högra halvan */
+  .right {
+    background-color: #f0f0f0;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+   
+  .right h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+   
+  .right p {
+    font-size: 16px;
+    color: #333;
+  }
